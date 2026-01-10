@@ -88,7 +88,7 @@ app = FastAPI(
 # CORS middleware for frontend (localhost:3000)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000", "https://touqeer-todo-app-phase2.web.app"],
+    allow_origins=["https://touqeer-todo-app-phase2.web.app", "http://localhost:3000", "http://127.0.0.1:3000", "https://touqeer-todo-app-phase2.web.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
